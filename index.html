@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>CodiAula Secundària</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FF7A00">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* Layout: capçalera amb pestanyes; al generador, formulari a l'esquerra i dossier a la dreta (en columna al mòbil). */
@@ -700,7 +705,7 @@ const ERR = {
   upstream_error: "S'ha interromput la connexió. Torna-ho a provar."
 };
 
-const WORKER_URL = "https://roboaula.avillar9.workers.dev";
+const WORKER_URL = "https://POSA-AQUI-LA-URL-DEL-WORKER";
 function gLoad() {}
 function repairJson(t) {
   let inStr = false, esc = false, o = ""; const st = [];
