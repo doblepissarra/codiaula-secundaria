@@ -284,7 +284,7 @@ a.fam:hover { transform: translateY(-1px); box-shadow: 0 3px 10px color-mix(in s
 a.fam:after { content: "\2197"; font-size: 12px; color: var(--muted); }
 .f-pri { --fc: #E58A42; } .f-sec { --fc: #8A3F54; } .f-dig { --fc: #74B898; }
 .fam[aria-current] { cursor: default; } .fam[aria-current] i { box-shadow: none; }
-@media (max-width: 560px) { .fam small { display: none; } .family-lb { flex: 1 0 100%; } }
+@media (max-width: 560px) { .family-in { flex-wrap: nowrap; gap: 6px; padding-block: 6px; overflow-x: auto; } .family-lb { display: none; } .fam { flex: none; padding: 3px 10px 3px 5px; gap: 5px; } .fam i { width: 14px; height: 14px; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--fc) 55%, #fff); } .fam b { font-size: 12px; } .fam small, a.fam:after { display: none; } .fam[aria-current] i { box-shadow: none; } }
 </style></head><body>
 <nav class="family" aria-label="Família CodiAula"><div class="wrap family-in"><span class="family-lb">Família CodiAula</span><a class="fam f-pri" href="https://doblepissarra.github.io/codiaula/" target="_blank" rel="noopener"><i></i><b>Primària</b><small>Robòtica i programació</small></a><span class="fam f-sec" aria-current="page"><i></i><b>Secundària</b><small>Robòtica i programació</small></span><a class="fam f-dig" href="https://doblepissarra.github.io/codiaula-digital/" target="_blank" rel="noopener"><i></i><b>Digital</b><small>Eines i competència digital</small></a></div></nav>
 
