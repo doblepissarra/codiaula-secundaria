@@ -5,7 +5,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#FF7A00">
+<meta name="theme-color" content="#8A3F54">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* Layout: capçalera amb pestanyes; al generador, formulari a l'esquerra i dossier a la dreta (en columna al mòbil). */
@@ -270,7 +270,24 @@ body{margin:0}
 .credit-tx { margin: 0; text-align: center; font-size: 14px; line-height: 1.45; }
 .credit-cc img { display: block; width: 80px; height: auto; }
 .logos { margin-top: 8px; }
+.brand-mark svg { }
+:root { --accent: #8A3F54; --accent-ink: #FFFFFF; --accent-soft: #F6E7EB; --accent-text: #7A2E44; --signal: #C98A9A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #D98CA2; --accent-ink: #2B0F18; --accent-soft: #3A1B26; --accent-text: #EDB4C3; --signal: #E3A3B3; } }
+:root[data-theme="dark"] { --accent: #D98CA2; --accent-ink: #2B0F18; --accent-soft: #3A1B26; --accent-text: #EDB4C3; --signal: #E3A3B3; }
+.family { background: var(--surface); border-bottom: 1px solid var(--line); }
+.family-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-block: 8px; }
+.family-lb { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.fam { --fc: var(--accent); display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px 5px 8px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--fc) 45%, var(--line)); background: color-mix(in srgb, var(--fc) 10%, var(--surface)); color: var(--ink); text-decoration: none; line-height: 1.15; transition: transform .15s, box-shadow .15s; }
+.fam i { width: 22px; height: 22px; border-radius: 50%; background: var(--fc); box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--fc) 55%, #fff); flex: none; }
+.fam b { font-size: 13.5px; } .fam small { font-size: 11.5px; color: var(--muted); }
+a.fam:hover { transform: translateY(-1px); box-shadow: 0 3px 10px color-mix(in srgb, var(--fc) 30%, transparent); }
+a.fam:after { content: "\2197"; font-size: 12px; color: var(--muted); }
+.f-pri { --fc: #E58A42; } .f-sec { --fc: #8A3F54; } .f-dig { --fc: #74B898; }
+.fam[aria-current] { cursor: default; } .fam[aria-current] i { box-shadow: none; }
+@media (max-width: 560px) { .fam small { display: none; } .family-lb { flex: 1 0 100%; } }
 </style></head><body>
+<nav class="family" aria-label="Família CodiAula"><div class="wrap family-in"><span class="family-lb">Família CodiAula</span><a class="fam f-pri" href="https://doblepissarra.github.io/codiaula/" target="_blank" rel="noopener"><i></i><b>Primària</b><small>Robòtica i programació</small></a><span class="fam f-sec" aria-current="page"><i></i><b>Secundària</b><small>Robòtica i programació</small></span><a class="fam f-dig" href="https://doblepissarra.github.io/codiaula-digital/" target="_blank" rel="noopener"><i></i><b>Digital</b><small>Eines i competència digital</small></a></div></nav>
+
 
 <header class="top">
   <div class="wrap">
@@ -705,7 +722,7 @@ const ERR = {
   upstream_error: "S'ha interromput la connexió. Torna-ho a provar."
 };
 
-const WORKER_URL = "https://roboaula.avillar9.workers.dev";
+const WORKER_URL = "https://https://roboaula.avillar9.workers.dev";
 function gLoad() {}
 function repairJson(t) {
   let inStr = false, esc = false, o = ""; const st = [];
